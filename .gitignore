@@ -371,3 +371,5 @@ FodyWeavers.xsd
 *.pgpass
 *.backup
 *.dump
+.portfolio-demo/
+artifacts/portfolio/

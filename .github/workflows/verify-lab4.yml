@@ -1,7 +1,7 @@
 name: Verify CampusEQ API and Desktop
 on:
   push:
-    branches: [main, lab4/postgresql-workflows, lab5/api-integration, lab6/automated-verification]
+    branches: [main, lab4/postgresql-workflows, lab5/api-integration, lab6/automated-verification, 'portfolio/**']
   pull_request:
   workflow_dispatch:
 permissions:
